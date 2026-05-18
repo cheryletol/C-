@@ -1,0 +1,18 @@
+<MudNavMenu>
+    <MudNavLink Href="" Match="NavLinkMatch.All" Icon="@Icons.Material.Filled.Home">Home</MudNavLink>
+    
+    <AuthorizeView>
+        <Authorized>
+            <AuthorizeView Roles="Admin" Context="adminContext">
+                <MudNavLink Href="/user" Match="NavLinkMatch.Prefix" Icon="@Icons.Material.Filled.Person">User</MudNavLink>
+            </AuthorizeView>
+
+            <MudNavLink Href="/uploads" Match="NavLinkMatch.Prefix" Icon="@Icons.Material.Filled.Add">Uploads</MudNavLink>
+            <MudNavLink Href="document" Match="NavLinkMatch.Prefix" Icon="@Icons.Material.Filled.List">Document</MudNavLink>
+            <MudNavLink Href="/types" Match="NavLinkMatch.Prefix" Icon="@Icons.Material.Filled.Category">Types</MudNavLink>
+        </Authorized>
+        <NotAuthorized>
+            <MudNavLink Href="/login" Match="NavLinkMatch.All" Icon="@Icons.Material.Filled.Login">Login</MudNavLink>
+        </NotAuthorized>
+    </AuthorizeView>
+</MudNavMenu>

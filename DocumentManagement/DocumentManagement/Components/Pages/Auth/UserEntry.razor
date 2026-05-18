@@ -1,0 +1,134 @@
+@page "/user/create"
+@page "/user/edit/{id:int}"
+@inject IUserService UserService
+@inject NavigationManager _navigation
+@inject ISnackbar snackbar
+@attribute [Authorize(Roles = "Admin")]
+
+<MudText Typo="Typo.h5" class="mb-4" Align="Align.Center">
+    @(Id == 0 ? "Create User" : "Edit User")
+</MudText>
+
+<EditForm Model="user" OnValidSubmit="Save">
+    <DataAnnotationsValidator />    
+    <MudGrid Justify="Justify.Center">
+        <MudItem xs="12" sm="10" md="8" lg="6">
+            <MudCard Elevation="4">
+                <MudCardContent>
+                    <MudTextField @bind-Value="user.Name"
+                                  Label="Name"
+                                  Variant="Variant.Outlined"
+                                  Required="true"
+                                  For="@(() => user.Name)"
+                                  Margin="Margin.Normal" />
+
+                    <MudTextField @bind-Value="user.Email"
+                                  Label="Email"
+                                  Variant="Variant.Outlined"
+                                  Required="true"
+                                  InputType="InputType.Email"
+                                  For="@(() => user.Email)"
+                                  Margin="Margin.Normal" />
+                       
+                    <MudTextField @bind-Value="user.Username"
+                                  Label="Username"
+                                  Variant="Variant.Outlined"
+                                  Required="true"
+                                  For="@(() => user.Username)"
+                                  Margin="Margin.Normal" />
+
+                    @if (Id == 0)
+                    {
+                        <MudTextField @bind-Value="user.Password"
+                                      Label="Password"
+                                      Variant="Variant.Outlined"
+                                      Required="true"
+                                      InputType="InputType.Password"
+                                      For="@(() => user.Password)"
+                                      Margin="Margin.Normal" />
+                    }
+                    else
+                    {
+                        <MudTextField @bind-Value="newPassword"
+                                      Label="New Password (leave blank to keep current)"
+                                      Variant="Variant.Outlined"
+                                      InputType="InputType.Password"
+                                      Margin="Margin.Normal" />
+                    }
+
+                    <MudSelect T="Roles" @bind-Value="user.Role"
+                               Label="Role"
+                               Variant="Variant.Outlined"
+                               Margin="Margin.Normal">
+                        @foreach (var role in Enum.GetValues<Roles>())
+                        {
+                            <MudSelectItem Value="@(role)">@role.ToString()</MudSelectItem>
+                        }
+                    </MudSelect>
+
+                    <div class="d-flex justify-center mt-6">
+                        <MudButton ButtonType="ButtonType.Submit" Variant="Variant.Filled" Color="Color.Primary" Class="mr-2">
+                            @(Id == 0 ? "Save" : "Update")
+                        </MudButton>
+                        <MudButton OnClick="Cancel" Variant="Variant.Outlined" Color="Color.Secondary">
+                            Cancel
+                        </MudButton>
+                    </div>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+    </MudGrid>
+</EditForm> 
+
+@code {
+    [Parameter]
+    public int Id { get; set; }
+
+    User user = new();
+    string? newPassword;
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (Id != 0)
+        {
+            var existingUser = await UserService.GetUserById(Id);
+            if (existingUser != null)
+            {
+                user = existingUser;
+            }
+        }
+    }
+
+    private async Task Save()
+    {
+        try
+        {
+            if (Id == 0)
+            {
+                await UserService.Register(user);
+                snackbar.Add("User added successfully", Severity.Success);
+            }
+            else
+            {
+                if (!string.IsNullOrWhiteSpace(newPassword))
+                {
+                    user.Password = newPassword; // UserService.UpdateUser should handle hashing if needed, or we can hash here
+                    // Note: In our current UserService, Register hashes but UpdateUser just updates.
+                    // I'll update UserService to handle hashing in Update if password changed.
+                }
+                await UserService.UpdateUser(user);
+                snackbar.Add("User updated successfully", Severity.Success);
+            }
+            _navigation.NavigateTo("/user");
+        }
+        catch (Exception ex)
+        {
+            snackbar.Add($"Error: {ex.Message}", Severity.Error);
+        }
+    }
+
+    private void Cancel()
+    {
+        _navigation.NavigateTo("/user");
+    }  
+}

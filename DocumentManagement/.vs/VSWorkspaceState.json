@@ -1,0 +1,18 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\DocumentManagement",
+    "\\DocumentManagement\\bin",
+    "\\DocumentManagement\\bin\\Release",
+    "\\DocumentManagement\\bin\\Release\\net10.0",
+    "\\DocumentManagement\\Components",
+    "\\DocumentManagement\\Features",
+    "\\DocumentManagement\\Features\\Data",
+    "\\DocumentManagement\\Features\\Helpers",
+    "\\DocumentManagement\\Features\\Repositories",
+    "\\DocumentManagement\\Features\\Repositories\\Implementations",
+    "\\DocumentManagement\\Features\\Repositories\\Interfaces"
+  ],
+  "SelectedNode": "\\DocumentManagement\\Components\\_Imports.razor",
+  "PreviewInSolutionExplorer": false
+}

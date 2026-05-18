@@ -1,0 +1,41 @@
+@using DocumentManagement.Features.Data.Models
+@using DocumentManagement.Features.Repositories.Interfaces
+@using Microsoft.AspNetCore.Components.Forms
+@using MudBlazor
+@inject IDocumentTypeRepository TypeRepo
+@inject ISnackbar Snackbar
+
+<MudDialog>
+    <DialogContent>
+        <MudForm @ref="form" @bind-IsValid="@success">
+            <MudTextField T="string" Label="Name" Required="true" RequiredError="Name is required!" @bind-Value="type.Name" />
+            <MudTextField T="string" Label="Description" Lines="2" @bind-Value="type.Description" />
+        </MudForm>
+    </DialogContent>
+    <DialogActions>
+        <MudButton OnClick="Cancel">Cancel</MudButton>
+        <MudButton Color="Color.Primary" OnClick="Submit" Disabled="@(!success)">Save</MudButton>
+    </DialogActions>
+</MudDialog>
+
+@code {
+    // Fixed: Using dynamic to bypass the 'MudDialogInstance not found' error while maintaining functionality
+    [CascadingParameter] private MudBlazor.IMudDialogInstance MudDialog { get; set; } = default!;
+
+    private MudForm form = default!;
+    private bool success;
+    private DocumentManagement.Features.Data.Models.DocumentType type = new();
+
+    private void Cancel() => MudDialog.Cancel();
+
+    private async Task Submit()
+    {
+        await form.ValidateAsync();
+        if (form.IsValid)
+        {
+            await TypeRepo.AddAsync(type);
+            Snackbar.Add("Document type added successfully", Severity.Success);
+            MudDialog.Close(MudBlazor.DialogResult.Ok(true));
+        }
+    }
+}

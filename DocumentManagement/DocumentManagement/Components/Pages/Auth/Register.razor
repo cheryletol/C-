@@ -1,0 +1,58 @@
+@page "/register"
+@using DocumentManagement.Features.Data.Models
+@using DocumentManagement.Features.Data.Enums
+@inject IUserService UserService
+@inject NavigationManager Navigation
+@layout Authlayout
+@rendermode InteractiveServer
+
+<MudText Typo="Typo.h5" Class="mb-4">Create an Account</MudText>
+
+<EditForm Model="@user" OnValidSubmit="HandleRegister">
+    <DataAnnotationsValidator />
+    
+    <MudTextField @bind-Value="user.Name" Label="Full Name" Variant="Variant.Outlined" For="@(() => user.Name)" Class="mb-3"/>
+    <MudTextField @bind-Value="user.Email" Label="Email" Variant="Variant.Outlined" For="@(() => user.Email)" InputType="InputType.Email" Class="mb-3"/>
+    <MudTextField @bind-Value="user.Username" Label="Username" Variant="Variant.Outlined" For="@(() => user.Username)" Class="mb-3"/>
+    <MudTextField @bind-Value="user.Password" Label="Password" Variant="Variant.Outlined" For="@(() => user.Password)" InputType="InputType.Password" Class="mb-3"/>
+    <MudTextField @bind-Value="confirmPassword" Label="Confirm Password" Variant="Variant.Outlined" InputType="InputType.Password" Class="mb-4"/>
+
+    @if (!string.IsNullOrEmpty(errorMessage))
+    {
+        <MudText Color="Color.Error" Typo="Typo.body2" Class="mb-3">@errorMessage</MudText>
+    }
+
+    <MudButton ButtonType="ButtonType.Submit" Variant="Variant.Filled" Color="Color.Primary" FullWidth="true" Size="Size.Large">Register</MudButton>
+    
+    <div class="mt-4 d-flex justify-center">
+        <MudLink href="/login">Already have an account? Login</MudLink>
+    </div>
+</EditForm>
+
+@code {
+    private User user = new User();
+    private string confirmPassword = "";
+    private string errorMessage = "";
+
+    private async Task HandleRegister()
+    {
+        errorMessage = "";
+
+        if (user.Password != confirmPassword)
+        {
+            errorMessage = "Passwords do not match.";
+            return;
+        }
+
+        try
+        {
+            user.Role = Roles.User; // Default role
+            await UserService.Register(user);
+            Navigation.NavigateTo("/login");
+        }
+        catch (Exception ex)
+        {
+            errorMessage = ex.Message;
+        }
+    }
+}

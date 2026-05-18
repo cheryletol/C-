@@ -1,0 +1,45 @@
+@page "/uploads"
+@using DocumentManagement.Features.Data.Models
+@rendermode InteractiveServer
+
+<MudText Typo="Typo.h4" Class="mb-4">Uploads</MudText>
+
+<InputFile id="fileInput" OnChange="UploadFiles" hidden />
+<MudButton HtmlTag="label" 
+           Variant="Variant.Filled" 
+           Color="Color.Primary" 
+           StartIcon="@Icons.Material.Filled.CloudUpload" 
+           for="fileInput">
+    Upload File
+</MudButton>
+
+<MudTable Items="@uploads" Hover="true" Class="mt-4">
+    <HeaderContent>
+        <MudTh>File Name</MudTh>
+        <MudTh>Size (KB)</MudTh>
+        <MudTh>Date</MudTh>
+    </HeaderContent>
+    <RowTemplate>
+        <MudTd DataLabel="File Name">@context.FileName</MudTd>
+        <MudTd DataLabel="Size">@(context.FileSize / 1024)</MudTd>
+        <MudTd DataLabel="Date">@context.UploadedAt.ToString("g")</MudTd>
+    </RowTemplate>
+</MudTable>
+
+@code {
+    private List<Upload> uploads = new();
+
+    private void UploadFiles(InputFileChangeEventArgs e)
+    {
+        // For demonstration purposes, we just add it to the list
+        foreach (var file in e.GetMultipleFiles())
+        {
+            uploads.Add(new Upload
+            {
+                FileName = file.Name,
+                FileSize = file.Size,
+                UploadedAt = DateTime.Now
+            });
+        }
+    }
+}

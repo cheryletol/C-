@@ -1,0 +1,127 @@
+@using DocumentManagement.Features.Data.Models
+@using DocumentManagement.Features.Repositories.Interfaces
+@using Microsoft.AspNetCore.Components.Forms
+@using MudBlazor
+@inject IDocumentRepository DocumentRepo
+@inject IDocumentTypeRepository TypeRepo
+@inject IWebHostEnvironment Env
+@inject ISnackbar Snackbar
+
+<MudDialog>
+    <DialogContent>
+        <MudForm @ref="form" @bind-IsValid="@success">
+            <MudTextField T="string" Label="Title" Required="true" RequiredError="Title is required!" @bind-Value="document.Title" />
+            <MudTextField T="string" Label="Description" Lines="3" @bind-Value="document.Description" />
+            <MudSelect T="int" Label="Document Type" @bind-Value="document.DocumentTypeId" Required="true" RequiredError="Type is required!">
+                @foreach (var type in types)
+                {
+                    <MudSelectItem Value="@type.Id">@type.Name</MudSelectItem>
+                }
+            </MudSelect>
+            
+            <MudText Typo="Typo.subtitle2" Class="mt-4">Files</MudText>
+            <InputFile id="fileInput" OnChange="UploadFiles" multiple hidden />
+            <MudButton HtmlTag="label"
+                       Variant="Variant.Filled"
+                       Color="Color.Primary"
+                       StartIcon="@Icons.Material.Filled.CloudUpload"
+                       for="fileInput">
+                Select Files
+            </MudButton>
+
+            @if (selectedFiles.Any())
+            {
+                <MudList T="string">
+                    @foreach (var file in selectedFiles)
+                    {
+                        <MudListItem Icon="@Icons.Material.Filled.AttachFile">
+                            @file.Name (@(file.Size / 1024) KB)
+                        </MudListItem>
+                    }
+                </MudList>
+            }
+        </MudForm>
+    </DialogContent>
+    <DialogActions>
+        <MudButton OnClick="Cancel">Cancel</MudButton>
+        <MudButton Color="Color.Primary" OnClick="Submit" Disabled="@(!success)">Save</MudButton>
+    </DialogActions>
+</MudDialog>
+
+@code {
+    // Using dynamic here as a workaround if MudDialogInstance is not being resolved correctly by your compiler
+    [CascadingParameter] private MudBlazor.IMudDialogInstance MudDialog { get; set; } = default!;
+    
+    [Parameter] public int CurrentUserId { get; set; }
+
+    private MudForm form = default!;
+    private bool success;
+    private DocumentManagement.Features.Data.Models.Document document = new();
+    private List<DocumentManagement.Features.Data.Models.DocumentType> types = new();
+    private List<IBrowserFile> selectedFiles = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        types = await TypeRepo.GetAllAsync();
+        if (types.Any())
+        {
+            document.DocumentTypeId = types.First().Id;
+        }
+    }
+
+    private void UploadFiles(InputFileChangeEventArgs e)
+    {
+        foreach (var file in e.GetMultipleFiles(10))
+        {
+            selectedFiles.Add(file);
+        }
+    }
+
+    private void Cancel() => MudDialog.Cancel();
+
+    private async Task Submit()
+    {
+        await form.ValidateAsync();
+        if (form.IsValid)
+        {
+            try
+            {
+                document.UserId = CurrentUserId;
+                document.CreatedAt = DateTime.Now;
+                document.UpdatedAt = DateTime.Now;
+
+                var uploadsPath = Path.Combine(Env.WebRootPath, "uploads");
+                if (!Directory.Exists(uploadsPath))
+                {
+                    Directory.CreateDirectory(uploadsPath);
+                }
+
+                foreach (var file in selectedFiles)
+                {
+                    var trustedFileName = Guid.NewGuid().ToString() + Path.GetExtension(file.Name);
+                    var path = Path.Combine(uploadsPath, trustedFileName);
+
+                    await using FileStream fs = new(path, FileMode.Create);
+                    await file.OpenReadStream(maxAllowedSize: 10 * 1024 * 1024).CopyToAsync(fs);
+
+                    document.Uploads.Add(new DocumentManagement.Features.Data.Models.Upload
+                    {
+                        FileName = file.Name,
+                        FilePath = "uploads/" + trustedFileName,
+                        FileSize = file.Size,
+                        ContentType = file.ContentType,
+                        UploadedAt = DateTime.Now
+                    });
+                }
+
+                await DocumentRepo.AddAsync(document);
+                Snackbar.Add("Document added successfully", Severity.Success);
+                MudDialog.Close(MudBlazor.DialogResult.Ok(true));
+            }
+            catch (Exception ex)
+            {
+                Snackbar.Add($"Error: {ex.Message}", Severity.Error);
+            }
+        }
+    }
+}

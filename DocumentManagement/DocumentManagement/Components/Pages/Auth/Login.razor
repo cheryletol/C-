@@ -1,0 +1,39 @@
+@page "/login"
+@inject IUserService AuthService
+@inject AuthStateProvider AuthProvider
+@inject NavigationManager _navigation
+@layout Authlayout
+@rendermode InteractiveServer
+
+<MudText Typo="Typo.h5" class="mb-4">Login</MudText>
+<MudTextField @bind-Value="Username" Label="Username" Variant="Variant.Outlined"/>
+<MudTextField @bind-Value="Password" Label="Password" InputType="InputType.Password" Variant="Variant.Outlined" Class="mt-2"/>
+
+<MudButton Variant="Variant.Filled" Color="Color.Primary" Class="mt-4" FullWidth OnClick="LoginUser">Login</MudButton>
+<MudText Color="Color.Error">@Message</MudText>
+
+<div class="mt-4 d-flex justify-center">
+    <MudLink href="/register">Don't have an account? Register</MudLink>
+</div>
+
+@code {
+    String Username = "";
+    String Password = "";
+    String Message = "";
+
+    async Task LoginUser()
+    {
+        var user = await AuthService.Login(Username, Password);
+        if (user == null)
+
+        {
+            Message = "Invalid username or password";
+            return;
+        }
+        else
+        {
+            AuthProvider.SetUser(user.Id, user.Username, user.Role);
+            _navigation.NavigateTo("/");
+        }
+    }
+}

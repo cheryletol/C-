@@ -1,0 +1,62 @@
+@page "/user"
+@using DocumentManagement.Features.Data.Models
+@using DocumentManagement.Features.Services.Interfaces
+@inject IUserService UserService
+@inject NavigationManager Navigation
+@inject MudBlazor.IDialogService DialogService
+@inject ISnackbar Snackbar
+@using MudBlazor
+@attribute [Authorize(Roles = "Admin")]
+@rendermode InteractiveServer
+
+<MudText Typo="Typo.h4" Class="mb-4">User Management</MudText>
+
+<MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="CreateUser" StartIcon="@Icons.Material.Filled.Add" Class="mb-4">
+    Add User
+</MudButton>
+
+<MudTable Items="@users" Hover="true" Breakpoint="Breakpoint.Sm" Loading="@loading" LoadingProgressColor="Color.Info">
+    <HeaderContent>
+        <MudTh>Name</MudTh>
+        <MudTh>Email</MudTh>
+        <MudTh>Username</MudTh>
+        <MudTh>Role</MudTh>
+        <MudTh>Actions</MudTh>
+    </HeaderContent>
+    <RowTemplate>
+        <MudTd DataLabel="Name">@context.Name</MudTd>
+        <MudTd DataLabel="Email">@context.Email</MudTd>
+        <MudTd DataLabel="Username">@context.Username</MudTd>
+        <MudTd DataLabel="Role">@context.Role</MudTd>
+        <MudTd DataLabel="Actions">
+            <MudIconButton Icon="@Icons.Material.Filled.Edit" Color="Color.Primary" OnClick="@(() => EditUser(context.Id))" />
+        </MudTd>
+    </RowTemplate>
+</MudTable>
+
+@code {
+    private List<User> users = new();
+    private bool loading = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadUsers();
+    }
+
+    private async Task LoadUsers()
+    {
+        loading = true;
+        users = await UserService.GetAllUsers();
+        loading = false;
+    }
+
+    private void CreateUser()
+    {
+        Navigation.NavigateTo("/user/create");
+    }
+
+    private void EditUser(int id)
+    {
+        Navigation.NavigateTo($"/user/edit/{id}");
+    }
+}

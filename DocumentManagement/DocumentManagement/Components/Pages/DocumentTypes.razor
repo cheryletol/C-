@@ -1,0 +1,73 @@
+@page "/types"
+@using DocumentManagement.Features.Data.Models
+@using DocumentManagement.Features.Repositories.Interfaces
+@inject IDocumentTypeRepository TypeRepo
+@inject IDialogService DialogService
+@rendermode InteractiveServer
+
+<MudText Typo="Typo.h4" Class="mb-4">Document Types</MudText>
+
+<MudButton Variant="Variant.Filled" Color="Color.Primary" StartIcon="@Icons.Material.Filled.Add" Class="mb-4" OnClick="OpenAddDialog">
+    Add Type
+</MudButton>
+
+<MudTable Items="@types" Hover="true" EmptyContent="No document types found.">
+    <HeaderContent>
+        <MudTh>Name</MudTh>
+        <MudTh>Description</MudTh>
+        <MudTh>Actions</MudTh>
+    </HeaderContent>
+    <RowTemplate>
+        <MudTd DataLabel="Name">@context.Name</MudTd>
+        <MudTd DataLabel="Description">@context.Description</MudTd>
+        <MudTd DataLabel="Actions">
+            <MudIconButton Icon="@Icons.Material.Filled.Delete" Color="Color.Error" OnClick="@(() => DeleteType(context.Id))" />
+        </MudTd>
+    </RowTemplate>
+</MudTable>
+
+@code {
+    private List<DocumentType> types = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadTypes();
+    }
+
+    private async Task LoadTypes()
+    {
+        types = await TypeRepo.GetAllAsync();
+    }
+
+    private async Task OpenAddDialog()
+    {
+        var options = new DialogOptions { CloseButton = true, MaxWidth = MaxWidth.Small, FullWidth = true };
+        var dialog = await DialogService.ShowAsync<AddDocumentTypeDialog>("Add Document Type", options);
+        var result = await dialog.Result;
+
+        if (result != null && !result.Canceled)
+        {
+            await LoadTypes();
+        }
+    }
+
+    private async Task DeleteType(int id)
+    {
+        var parameters = new DialogParameters<MudMessageBox>
+        {
+            { x => x.Title, "Delete Document Type" },
+            { x => x.MarkupMessage, new MarkupString("Are you sure you want to delete this document type? This may affect existing documents.") },
+            { x => x.YesText, "Delete!" },
+            { x => x.CancelText, "Cancel" }
+        };
+
+        var dialog = await DialogService.ShowAsync<MudMessageBox>("Delete Type", parameters);
+        var result = await dialog.Result;
+
+        if (result != null && !result.Canceled)
+        {
+            await TypeRepo.DeleteAsync(id);
+            await LoadTypes();
+        }
+    }
+}

@@ -1,0 +1,509 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Data\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Features\\Data\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Migrations\\20260423000327_changeDataTypeofUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Migrations\\20260423000327_changeDataTypeofUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\AddDocumentTypeDialog.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Pages\\AddDocumentTypeDialog.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\Authlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Layout\\Authlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\NavMenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Layout\\NavMenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\MainLayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Layout\\MainLayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Data\\AppDbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Features\\Data\\AppDbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\AddDocumentDialog.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Pages\\AddDocumentDialog.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Document.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Pages\\Document.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Repositories\\Implementations\\UserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Features\\Repositories\\Implementations\\UserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Pages\\Home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Auth\\UserList.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Pages\\Auth\\UserList.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Services\\Implementations\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Features\\Services\\Implementations\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Helpers\\AuthStateProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Features\\Helpers\\AuthStateProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Uploads.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Pages\\Uploads.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Auth\\UserEntry.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Pages\\Auth\\UserEntry.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Repositories\\Interfaces\\IUserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Features\\Repositories\\Interfaces\\IUserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Data\\Enums\\Roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Features\\Data\\Enums\\Roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Auth\\Login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Pages\\Auth\\Login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Services\\Interfaces\\IUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Features\\Services\\Interfaces\\IUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\_Imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\_Imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Component2.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Component2.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Helpers\\RedirectTologin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Features\\Helpers\\RedirectTologin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\App.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\App.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\ReconnectModal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\Components\\Layout\\ReconnectModal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\DocumentManagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\DocumentManagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DocumentManagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddDocumentTypeDialog.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\AddDocumentTypeDialog.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Pages\\AddDocumentTypeDialog.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\AddDocumentTypeDialog.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Pages\\AddDocumentTypeDialog.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwBYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T04:33:36.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Authlayout.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\Authlayout.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Layout\\Authlayout.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\Authlayout.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Layout\\Authlayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T07:14:43.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T04:00:10.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAGIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T22:44:43.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Data\\Models\\User.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Features\\Data\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Data\\Models\\User.cs",
+              "RelativeToolTip": "DocumentManagement\\Features\\Data\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:08:01.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbcontext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Data\\AppDbcontext.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Features\\Data\\AppDbcontext.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Data\\AppDbcontext.cs",
+              "RelativeToolTip": "DocumentManagement\\Features\\Data\\AppDbcontext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T03:36:54.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddDocumentDialog.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\AddDocumentDialog.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Pages\\AddDocumentDialog.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\AddDocumentDialog.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Pages\\AddDocumentDialog.razor",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAIwDQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-11T04:26:25.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Document.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Document.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Pages\\Document.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Document.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Pages\\Document.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T06:25:45.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Features\\Repositories\\Implementations\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeToolTip": "DocumentManagement\\Features\\Repositories\\Implementations\\UserRepository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAArwCIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T13:56:16.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Program.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Program.cs",
+              "RelativeToolTip": "DocumentManagement\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T08:56:52.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DocumentManagement\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DocumentManagement\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T05:16:36.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T23:23:37.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserList.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Auth\\UserList.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Pages\\Auth\\UserList.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Auth\\UserList.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Pages\\Auth\\UserList.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T06:51:40.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Services\\Implementations\\UserService.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Features\\Services\\Implementations\\UserService.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Services\\Implementations\\UserService.cs",
+              "RelativeToolTip": "DocumentManagement\\Features\\Services\\Implementations\\UserService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAjwEsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T15:24:29.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthStateProvider.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Helpers\\AuthStateProvider.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Features\\Helpers\\AuthStateProvider.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Helpers\\AuthStateProvider.cs",
+              "RelativeToolTip": "DocumentManagement\\Features\\Helpers\\AuthStateProvider.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T05:09:04.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Uploads.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Uploads.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Pages\\Uploads.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Uploads.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Pages\\Uploads.razor",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T06:32:40.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserEntry.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Auth\\UserEntry.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Pages\\Auth\\UserEntry.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Auth\\UserEntry.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Pages\\Auth\\UserEntry.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T00:41:59.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Features\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "DocumentManagement\\Features\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T13:56:03.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Roles.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Data\\Enums\\Roles.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Features\\Data\\Enums\\Roles.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Data\\Enums\\Roles.cs",
+              "RelativeToolTip": "DocumentManagement\\Features\\Data\\Enums\\Roles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:43:43.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Auth\\Login.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Pages\\Auth\\Login.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Pages\\Auth\\Login.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Pages\\Auth\\Login.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T09:03:10.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Features\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "DocumentManagement\\Features\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T15:17:34.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\_Imports.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\_Imports.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T05:14:04.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Component2.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Component2.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Component2.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Component2.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Component2.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T07:37:50.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260423000327_changeDataTypeofUser.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Migrations\\20260423000327_changeDataTypeofUser.cs",
+              "RelativeDocumentMoniker": "DocumentManagement\\Migrations\\20260423000327_changeDataTypeofUser.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Migrations\\20260423000327_changeDataTypeofUser.cs",
+              "RelativeToolTip": "DocumentManagement\\Migrations\\20260423000327_changeDataTypeofUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T00:03:28.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RedirectTologin.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Helpers\\RedirectTologin.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Features\\Helpers\\RedirectTologin.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Features\\Helpers\\RedirectTologin.razor",
+              "RelativeToolTip": "DocumentManagement\\Features\\Helpers\\RedirectTologin.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T08:27:30.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Routes.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Routes.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T07:24:28.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\App.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\App.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\App.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T05:02:37.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ReconnectModal.razor",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\ReconnectModal.razor",
+              "RelativeDocumentMoniker": "DocumentManagement\\Components\\Layout\\ReconnectModal.razor",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\Components\\Layout\\ReconnectModal.razor",
+              "RelativeToolTip": "DocumentManagement\\Components\\Layout\\ReconnectModal.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T07:12:05.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DocumentManagement.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\DocumentManagement.csproj",
+              "RelativeDocumentMoniker": "DocumentManagement\\DocumentManagement.csproj",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\DocumentManagement.csproj",
+              "RelativeToolTip": "DocumentManagement\\DocumentManagement.csproj",
+              "ViewState": "AgIAAAQAAAAAAAAAAABhwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-21T14:01:00.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "DocumentManagement\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\CSETOL_Activity6-10.cs\\OneDrive\\Desktop\\C#\\DocumentManagement\\DocumentManagement\\appsettings.json",
+              "RelativeToolTip": "DocumentManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-15T08:48:44.586Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

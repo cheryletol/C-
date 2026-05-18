@@ -1,0 +1,29 @@
+﻿@using DocumentManagement.Features.Helpers
+@using Microsoft.AspNetCore.Components.Authorization
+<CascadingAuthenticationState>
+<Router AppAssembly="typeof(Program).Assembly"> 
+    <Found Context="routeData">
+            <AuthorizeRouteView
+                RouteData="routeData"
+                DefaultLayout="typeof(Layout.MainLayout)">
+                <NotAuthorized>
+                    <MudText Color ="Color.Error">
+                        you are not authorized. Redirecting...
+
+                    </MudText>
+                    <RedirectTologin/>
+                </NotAuthorized>
+            <Authorizing>
+                <MudText>Checking authorization...</MudText>
+            </Authorizing>
+            </AuthorizeRouteView>
+
+            <FocusOnNavigate RouteData="routeData" Selector="h1" /> </Found>
+    <NotFound>
+            <MudText> page not found. </MudText>
+
+
+    </NotFound>
+        
+</Router>
+</CascadingAuthenticationState>

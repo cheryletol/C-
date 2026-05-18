@@ -1,0 +1,93 @@
+@page "/document"
+@using System.Security.Claims
+@using DocumentManagement.Features.Data.Models
+@using DocumentManagement.Features.Repositories.Interfaces
+@inject IDocumentRepository DocumentRepo
+@inject IDialogService DialogService
+@inject AuthenticationStateProvider AuthProvider
+@rendermode InteractiveServer
+
+<MudText Typo="Typo.h4" Class="mb-4">Documents</MudText>
+
+<MudButton Variant="Variant.Filled" Color="Color.Primary" StartIcon="@Icons.Material.Filled.Add" Class="mb-4" OnClick="OpenAddDialog">
+    New Document
+</MudButton>
+
+<MudTable Items="@documents" Hover="true" EmptyContent="No documents found.">
+    <HeaderContent>
+        <MudTh>Title</MudTh>
+        <MudTh>Type</MudTh>
+        <MudTh>Owner</MudTh>
+        <MudTh>Created</MudTh>
+        <MudTh>Actions</MudTh>
+    </HeaderContent>
+    <RowTemplate>
+        <MudTd DataLabel="Title">@context.Title</MudTd>
+        <MudTd DataLabel="Type">@context.Type?.Name</MudTd>
+        <MudTd DataLabel="Owner">@context.Owner?.Name</MudTd>
+        <MudTd DataLabel="Created">@context.CreatedAt.ToString("d")</MudTd>
+        <MudTd DataLabel="Actions">
+            <MudIconButton Icon="@Icons.Material.Filled.Delete" Color="Color.Error" OnClick="@(() => DeleteDocument(context.Id))" />
+        </MudTd>
+    </RowTemplate>
+</MudTable>
+
+@code {
+    private List<DocumentManagement.Features.Data.Models.Document> documents = new();
+    private int currentUserId;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthProvider.GetAuthenticationStateAsync();
+        var user = authState.User;
+
+        if (user.Identity != null && user.Identity.IsAuthenticated)
+        {
+            var userIdClaim = user.FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier);
+            if (userIdClaim != null && int.TryParse(userIdClaim.Value, out int id))
+            {
+                currentUserId = id;
+            }
+        }
+
+        await LoadDocuments();
+    }
+
+    private async Task LoadDocuments()
+    {
+        documents = await DocumentRepo.GetAllAsync();
+    }
+
+    private async Task OpenAddDialog()
+    {
+        var parameters = new DialogParameters { ["CurrentUserId"] = currentUserId };
+        var options = new DialogOptions { CloseButton = true, MaxWidth = MaxWidth.Small, FullWidth = true };
+        var dialog = await DialogService.ShowAsync<AddDocumentDialog>("Add New Document", parameters, options);
+        var result = await dialog.Result;
+
+        if (result != null && !result.Canceled)
+        {
+            await LoadDocuments();
+        }
+    }
+
+    private async Task DeleteDocument(int id)
+    {
+        var parameters = new DialogParameters<MudMessageBox>
+        {
+            { x => x.Title, "Delete Document" },
+            { x => x.MarkupMessage, new MarkupString("Are you sure you want to delete this document?") },
+            { x => x.YesText, "Delete!" },
+            { x => x.CancelText, "Cancel" }
+        };
+
+        var dialog = await DialogService.ShowAsync<MudMessageBox>("Delete Document", parameters);
+        var result = await dialog.Result;
+
+        if (result != null && !result.Canceled)
+        {
+            await DocumentRepo.DeleteAsync(id);
+            await LoadDocuments();
+        }
+    }
+}

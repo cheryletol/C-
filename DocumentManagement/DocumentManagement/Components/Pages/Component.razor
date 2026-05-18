@@ -1,0 +1,30 @@
+@code {
+    [PersistentState(AllowUpdates = true)]
+    public DocumentInfo[]? Documents { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (Documents is null)
+        {
+            // Simulate asynchronous loading to demonstrate a loading indicator
+            await Task.Delay(500);
+
+            var types = new[] { "PDF", "DOCX", "TXT", "HTML", "XLSX" };
+            Documents = Enumerable.Range(1, 5).Select(index => new DocumentInfo
+            {
+                Name = $"Document{index}.pdf",
+                Type = types[Random.Shared.Next(types.Length)],
+                Size = Random.Shared.Next(10, 1000),
+                LastModified = DateOnly.FromDateTime(DateTime.Now.AddDays(-index))
+            }).ToArray();
+        }
+    }
+
+    public class DocumentInfo
+    {
+        public string Name { get; set; }
+        public string Type { get; set; }
+        public int Size { get; set; }
+        public DateOnly LastModified { get; set; }
+    }
+}
